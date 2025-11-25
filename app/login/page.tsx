@@ -29,7 +29,7 @@ export default function Login() {
             type="submit"
             className="w-full p-2 bg-blue-600 text-white rounded-md hover:bg-blue-700"
           >
-            Login
+            
           </button>
         </form>
       </div>

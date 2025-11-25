@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 p-6">
@@ -5,8 +6,8 @@ export default function Home() {
         <h1 className="text-4xl font-bold mb-4">Welcome to Our Website</h1>
         
 
-        <button className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700">
-          Get Started
+        <button >
+          <Link href="/login" className="hover:text-blue-600">Login</Link>
         </button>
       </div>
     </div>
